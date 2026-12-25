@@ -1,4 +1,4 @@
-# Freight Rate Prediction!
+# Freight Rate Prediction
 
 This Python project predicts the total posted price of a freight shipment in US dollars. It compares a distance-based baseline with a histogram gradient boosting model.
 
